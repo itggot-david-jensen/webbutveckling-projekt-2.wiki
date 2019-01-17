@@ -1,4 +1,6 @@
 17/1-2019
+***
+
 Under dagen har jag arbetat med JS och SCSS, med visst HTML-arbete. Jag har gjort så att man kan öppna och stänga hamburgermenyn, under detta upplevde jag vissa problem med JS eftersom att jag hade sagt åt det att leta efter ".menuwrapper" istället för ".menucontainer" som faktiskt existerar. Jag har även nästa gång färdigställa allt grundläggande layout-arbete och bli klar med hamburgermenyn.
 
 10/1-2019
