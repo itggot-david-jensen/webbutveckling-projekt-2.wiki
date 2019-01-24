@@ -1,3 +1,7 @@
+24/1-2019
+***
+Jag har under dagens lektion justerat min HTML och SCSS och arbetat med JavaScript. Jag har färdigställt i stort sett allt på index-sidan, utöver bildbehandling och justering av teckenstorlek. Jag har även bara kalendernedräkningen kvar att göra i JavaScript. Det som har varit komplicerat idag var just JavaScript, då det har skett konflikter mellan klassnamn och jag har inte kunnat få en ordentlig toggle-funtion att fungera, utan använder istället 1 funktion för att öppna och en för att stänga min hamburgermeny och en otroligt ful if-else-if-sats för slumpandet av video. Nästa tillfälle jag arbetar skall jag försöka göra färdigt hela sidan, det finns även en chans att jag, i mån av tid, skrotar kalendernedräknaren.
+
 17/1-2019
 ***
 
