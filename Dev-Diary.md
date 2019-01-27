@@ -1,7 +1,7 @@
 27/1-2019
 ***
 
-Jag har idag färdigställt hela sidan. Under dagen har jag gjort tillägg och ändrat på alla dokument. Jag har även behandlat bilder (har tyvärr ingen PS-licens) för sidorna. Det som utgjorde den största utmaningen var att ta fram dynamiska marginaler för food-sidan, följt av nedräkningen till jul. Jag löste problemet med marginalerna genom att istället för att använda "margin" gjorde jag spacers som har en bredd som baseras på skärmbredd och en fast maxbredd, vilket leder till att marginalen blir något större när skärmen blir större. För nedräkningen behövde jag lära mig en hel del om JS och olika funktioner som finns inbyggda.
+Jag har idag färdigställt hela sidan. Under dagen har jag gjort tillägg och ändrat på alla dokument. Jag har även behandlat bilder (har tyvärr ingen PS-licens) för sidorna. Det som utgjorde den största utmaningen var att ta fram dynamiska marginaler för food-sidan, följt av nedräkningen till jul. Jag löste problemet med marginalerna genom att istället för att använda "margin" gjorde jag spacers som har en bredd som baseras på skärmbredd och en fast maxbredd, vilket leder till att marginalen blir något större när skärmen blir större. Detta kan dock ge udda resultat om man har en skärm med en icke-konventionell formfaktor. För nedräkningen behövde jag lära mig en hel del om JS och olika funktioner som finns inbyggda.
 
 
 24/1-2019
